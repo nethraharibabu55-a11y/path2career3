@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Certificate Generator</title>
+
+<style>
+body{
+font-family:Arial;
+background:#f4f4f4;
+text-align:center;
+padding:30px;
+}
+
+.certificate{
+background:white;
+border:10px solid #1e3a8a;
+padding:40px;
+width:800px;
+margin:auto;
+}
+
+input{
+padding:10px;
+margin:10px;
+width:250px;
+}
+
+button{
+padding:10px 20px;
+background:#2563eb;
+color:white;
+border:none;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Certificate Generator</h1>
+
+<input
+type="text"
+id="studentName"
+placeholder="Student Name">
+
+<input
+type="text"
+id="courseName"
+placeholder="Course Name">
+
+<br>
+
+<button onclick="generateCertificate()">
+Generate Certificate
+</button>
+
+<button onclick="window.print()">
+Download PDF
+</button>
+
+<br><br>
+
+<div class="certificate">
+
+<h2 class="website-name">
+Path2Career Learning Platform
+</h2>    
+
+<h1>Certificate of Completion</h1>
+
+<p>
+This certificate is awarded to
+</p>
+
+<h2 id="name">
+Student Name
+</h2>
+
+<p>
+for successfully completing
+</p>
+
+<h2 id="course">
+Course Name
+</h2>
+
+<p>
+Path2Career Learning Platform
+</p>
+
+</div>
+
+<script>
+
+function generateCertificate(){
+
+let name =
+document.getElementById("studentName").value;
+
+let course =
+document.getElementById("courseName").value;
+
+document.getElementById("name").innerHTML =
+name;
+
+document.getElementById("course").innerHTML =
+course;
+
+}
+
+</script>
+
+</body>
+</html>
